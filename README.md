@@ -11,35 +11,7 @@
 <tr>
 <td valign="top" width="62%">
 
-```js
-const miel = {
-    curso: "Ciência da Computação",
-
-    linguagens: [
-        "Java", "C", "C++", "Python",
-        "JavaScript", "HTML", "CSS"
-    ],
-
-    backEnd: [
-        "FastAPI", "MySQL",
-        "PostgreSQL", "Postman", "Git"
-    ],
-
-    hardware: [
-        "Arduino", "Raspberry Pi"
-    ],
-
-    design: [
-        "Bootstrap", "Figma", "Photoshop"
-    ],
-
-    interesses: [
-        "Back-end",
-        "Sistemas embarcados",
-        "IoT"
-    ],
-};
-```
+<img width="100%" src="./sobre-mim.svg" alt="Desenvolvedora back-end, estudante de Ciência da Computação na Unoeste, buscando estágio em back-end. Stack: Java, Python, C, C#, JavaScript, TypeScript e SQL. Destaques: 2º lugar no Hackathon FATEC 2026, aprendiz técnica na Atvos, instrutora de Git e GitHub e Scrum Master em projetos acadêmicos." />
 
 </td>
 <td valign="top" width="38%">
