@@ -54,8 +54,8 @@ const miel = {
 <br>
 <div align="center">
 
-<a href="https://www.linkedin.com/in/miel-j-velazquez-d-s-b14473221/"><img width="300" src="./linkedin.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:mieljazmim@gmail.com"><img width="300" src="./gmail.svg" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.instagram.com/velazquezmiel/"><img width="300" src="./instagram.svg" alt="Instagram" /></a>
+<a href="https://www.linkedin.com/in/miel-j-velazquez-d-s-b14473221/"><img width="250" src="./linkedin.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:mieljazmim@gmail.com"><img width="250" src="./gmail.svg" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/velazquezmiel/"><img width="250" src="./instagram.svg" alt="Instagram" /></a>
 
 </div>
