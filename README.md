@@ -15,9 +15,9 @@
 
 </td>
 <td valign="top" width="38%">
-
-<img width="100%" alt="Gato preto e branco olhando para cima, em estilo ASCII pixelado" src="https://github.com/user-attachments/assets/6d80bab8-60b6-478d-a9e8-e4e08adafd32" />
-<img width="100%" alt="Eu ao lado do notebook com código na tela, em estilo ASCII pixelado" src="https://github.com/user-attachments/assets/11713d9a-1595-488d-889d-1e8d5fa30f71" />
+  
+<img width="100%" src="https://github.com/user-attachments/assets/11713d9a-1595-488d-889d-1e8d5fa30f71" />
+<img width="100%" src="https://github.com/user-attachments/assets/6d80bab8-60b6-478d-a9e8-e4e08adafd32" />
 
 </td>
 </tr>
